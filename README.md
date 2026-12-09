@@ -1,4 +1,4 @@
-# Keiser M3i Bike for Home Assistant
+# Keiser M3i for Home Assistant
 
 A custom Home Assistant integration that decodes real-time Bluetooth Low Energy (BLE) broadcasts from **Keiser M3i** indoor bikes directly on your Home Assistant server using a local Bluetooth adapter or an **ESPHome Bluetooth Proxy**.
 

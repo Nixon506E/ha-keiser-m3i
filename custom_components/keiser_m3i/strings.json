@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Keiser M3i",
+        "description": "Configure your Keiser M3i indoor bike to receive telemetry via Home Assistant Bluetooth or an ESPHome Bluetooth Proxy.",
+        "data": {
+          "name": "Bike Name",
+          "equipment_id": "Equipment ID"
+        },
+        "data_description": {
+          "name": "A friendly name for your bike and its sensor entities.",
+          "equipment_id": "The ID shown on your bike's console at startup (1–255). Leave at 0 to listen to any nearby Keiser M3i."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "A Keiser M3i with this Equipment ID is already configured."
+    }
+  }
+}
